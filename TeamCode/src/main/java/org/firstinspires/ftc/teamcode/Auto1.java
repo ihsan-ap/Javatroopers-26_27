@@ -9,17 +9,17 @@ import org.firstinspires.ftc.vision.VisionPortal;
 import org.firstinspires.ftc.vision.apriltag.AprilTagDetection;
 import org.firstinspires.ftc.vision.apriltag.AprilTagProcessor;
 
-@Autonomous
-public class Auto1 extends LinearOpMode {
+//@Autonomous
+//public class Auto1 extends LinearOpMode {
 
-    AprilTagDetection detections;
+    //AprilTagDetection detections;
 
-    AprilTagProcessor processor;
+    //AprilTagProcessor processor;
 
-    VisionPortal.Builder;
+//    VisionPortal.Builder;
+    //@Override
+  //  void runOpMode() {
 
-    @Override
-    void runOpMode() {
+  //  }
+//}
 
-    }
-}
